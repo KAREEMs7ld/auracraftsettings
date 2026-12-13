@@ -1,0 +1,16 @@
+# Buttons that run another plugin's command (without the slash)
+commands:
+  tpa-toggle: "tpatoggle"   # command from your TPA plugin
+  tpa-auto: ""              # leave empty to hide the Auto Accept button
+  shop: "shop"
+  sell: "sell"
+  ah: "ah"
+  team: "team"
+  shardshop: "shop"   # ShopPlugin has no direct shard-shop command, so this opens /shop
+  homes: "homes"
+  rtp: "rtp"
+  orders: "orders"
+  spawn: "spawn"
+  warps: "warps"
+# Radius (blocks) used by the Hostile Mobs toggle
+hostile-radius: 32

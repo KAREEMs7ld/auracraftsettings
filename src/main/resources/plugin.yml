@@ -1,0 +1,21 @@
+name: AuraCraftSettings
+main: com.auracraft.settings.AuraCraftSettings
+version: 1.0.0
+api-version: '1.20'
+author: AuraCraft
+description: /settings GUI menu
+commands:
+  settings:
+    description: Open the settings menu
+    aliases: [setting]
+  msg:
+    description: Send a private message
+    aliases: [pm, w, tell]
+    usage: /msg <player> <message>
+permissions:
+  auracraft.settings:
+    default: true
+  auracraft.settings.kill:
+    default: true
+  auracraft.settings.nightvision:
+    default: true
